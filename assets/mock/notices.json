@@ -1,1 +1,137 @@
-{"notices": []}
+{
+  "server_time": "2026-12-09T12:00:00",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "2026-12-09T09:45:00",
+      "is_read": false,
+      "link": null
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "2026-12-07T11:59:59",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "2026-12-08T16:00:01",
+      "is_read": false,
+      "link": null
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "2026-12-06T17:30:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-08T19:00:00",
+      "is_read": true,
+      "link": "https://example.com/recordings/english-class"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final exam routine is out. Check the dates and prepare your schedule.",
+      "body_bn": "চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। তারিখ দেখে নিজের প্রস্তুতির পরিকল্পনা করুন।",
+      "published_at": "2026-12-09T10:00:00",
+      "is_read": false,
+      "link": "https://example.com/files/exam-routine.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি জমার অনুস্মারক",
+      "body_en": "Please pay the December tuition fee before the 15th to avoid a late charge.",
+      "body_bn": "বিলম্ব ফি এড়াতে অনুগ্রহ করে ১৫ তারিখের মধ্যে ডিসেম্বরের বেতন পরিশোধ করুন।",
+      "published_at": "2026-12-05T09:00:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A Physics revision live class has been added on Thursday at 7 PM.",
+      "body_bn": "বৃহস্পতিবার রাত ৭টায় পদার্থবিজ্ঞানের রিভিশন লাইভ ক্লাস যুক্ত হয়েছে।",
+      "published_at": "2026-12-08T14:20:00",
+      "is_read": false,
+      "link": null
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Result published",
+      "title_bn": "ফলাফল প্রকাশিত হয়েছে",
+      "body_en": "Model Test 1 results are now available in your profile.",
+      "body_bn": "মডেল টেস্ট ১ এর ফলাফল এখন আপনার প্রোফাইলে পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-04T13:10:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Library hours changed",
+      "title_bn": "লাইব্রেরির সময় পরিবর্তন",
+      "body_en": "The library will close at 6 PM on weekdays during exam week.",
+      "body_bn": "পরীক্ষার সপ্তাহে কর্মদিবসে লাইব্রেরি সন্ধ্যা ৬টায় বন্ধ হবে।",
+      "published_at": "2026-12-03T08:30:00",
+      "is_read": true,
+      "link": null
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Assignment due soon",
+      "title_bn": "অ্যাসাইনমেন্ট জমার সময় ঘনিয়ে এসেছে",
+      "body_en": "Submit your Chemistry assignment by Friday 11:59 PM. Late work will lose marks.",
+      "body_bn": "শুক্রবার রাত ১১:৫৯ এর মধ্যে রসায়ন অ্যাসাইনমেন্ট জমা দিন। দেরিতে জমা দিলে নম্বর কাটা যাবে।",
+      "published_at": "2026-12-09T11:15:00",
+      "is_read": false,
+      "link": "https://example.com/assignments/chemistry"
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Parent meeting",
+      "title_bn": "অভিভাবক সভা",
+      "body_en": "A parent meeting is scheduled for Saturday at 10 AM in the main hall.",
+      "body_bn": "শনিবার সকাল ১০টায় মূল হলরুমে অভিভাবক সভা অনুষ্ঠিত হবে।",
+      "published_at": "2026-12-02T15:00:00",
+      "is_read": false,
+      "link": null
+    }
+  ]
+}

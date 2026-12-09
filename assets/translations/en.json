@@ -1,3 +1,50 @@
 {
-  "app": { "title": "Notices" }
+  "app": { "title": "Notices" },
+  "actions": {
+    "markAllRead": "Mark all read",
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "categories": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "notice": {
+    "new": "New",
+    "unreadCount": "{} unread",
+    "attachment": "Open link",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{} min ago",
+    "hoursAgo": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "message": "New notices from your school show up here"
+  },
+  "caughtUp": {
+    "title": "You're all caught up",
+    "message": "There are no unread notices right now"
+  },
+  "error": {
+    "loadTitle": "Couldn't load notices",
+    "loadMessage": "Check your connection and try again."
+  },
+  "snackbar": {
+    "markFailed": "Couldn't mark as read",
+    "markAllFailed": "Couldn't mark all as read"
+  },
+  "debug": {
+    "failNextLoad": "Fail next load",
+    "failNextSave": "Fail next save"
+  }
 }
