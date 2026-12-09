@@ -43,6 +43,7 @@ abstract final class AppTheme {
       ),
       snackBarTheme: const SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
+        actionTextColor: AppColors.warning,
       ),
     );
   }
