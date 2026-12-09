@@ -6,17 +6,21 @@ All data is fictional and served by a local mock API. No real API keys.
 
 ## Screenshots and recording
 
-| Notices | Opened in place | Save failed (rollback) |
+| All notices | Opened in place | Unread: all caught up |
 | --- | --- | --- |
-| _todo_ | _todo_ | _todo_ |
+| ![All notices](docs/screenshots/notices-all.png) | ![Opened in place](docs/screenshots/notice-expanded.png) | ![All caught up](docs/screenshots/unread-all-caught-up.png) |
 
-| Loading | Empty | Error |
+| Exams filter | Classes filter | General filter |
 | --- | --- | --- |
-| _todo_ | _todo_ | _todo_ |
+| ![Exams](docs/screenshots/filter-exams.png) | ![Classes](docs/screenshots/filter-classes.png) | ![General](docs/screenshots/filter-general.png) |
+
+| Debug menu (fail next load / save) | Bangla |
+| --- | --- |
+| ![Debug menu](docs/screenshots/debug-menu.png) | ![Bangla](docs/screenshots/bangla.png) |
+
+Loading, empty, error and save-failed (rollback) screens are shown in the screen recording.
 
 Screen recording (30 s): [Google Drive folder](https://drive.google.com/drive/folders/1ue3oyljvMdJRZmF1wPOcAOrS9uQUh0Ql?usp=sharing)
-
-Screenshots go in `docs/screenshots/`.
 
 ## How to run
 
