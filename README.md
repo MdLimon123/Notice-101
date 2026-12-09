@@ -14,7 +14,7 @@ All data is fictional and served by a local mock API. No real API keys.
 | --- | --- | --- |
 | _todo_ | _todo_ | _todo_ |
 
-Screen recording (30 s): _todo_
+Screen recording (30 s): [Google Drive folder](https://drive.google.com/drive/folders/1ue3oyljvMdJRZmF1wPOcAOrS9uQUh0Ql?usp=sharing)
 
 Screenshots go in `docs/screenshots/`.
 
