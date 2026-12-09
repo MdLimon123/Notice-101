@@ -10,6 +10,10 @@ All data is fictional and served by a local mock API. No real API keys.
 | --- | --- | --- |
 | ![All notices](docs/screenshots/notices-all.png) | ![Opened in place](docs/screenshots/notice-expanded.png) | ![All caught up](docs/screenshots/unread-all-caught-up.png) |
 
+| Unread card, badge and swipe undo | Unread card in General, with undo |
+| --- | --- |
+| ![Unread badge and swipe undo](docs/screenshots/unread-badge-swipe-undo.png) | ![Unread card with undo](docs/screenshots/unread-card-undo.png) |
+
 | Exams filter | Classes filter | General filter |
 | --- | --- | --- |
 | ![Exams](docs/screenshots/filter-exams.png) | ![Classes](docs/screenshots/filter-classes.png) | ![General](docs/screenshots/filter-general.png) |
