@@ -4,8 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/network/debug_switches.dart';
 
-/// Overflow menu: language switch and the "fail next load / save" switches
-/// used to demo the error state and the rollback.
+
 class DebugMenuButton extends ConsumerWidget {
   const DebugMenuButton({super.key});
 

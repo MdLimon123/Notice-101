@@ -5,8 +5,7 @@ import '../../../../core/theme/app_spacing.dart';
 import '../../../../core/utils/relative_time.dart';
 import '../../domain/entities/notice.dart';
 
-/// One notice. Unread = bold title, tinted card, accent border and a "New"
-/// label (never colour alone). Read = faded. Tapping expands it in place.
+
 class NoticeCard extends StatelessWidget {
   const NoticeCard({
     super.key,
@@ -39,7 +38,6 @@ class NoticeCard extends StatelessWidget {
 
     return AnimatedOpacity(
       duration: const Duration(milliseconds: 200),
-      // Read cards fade back, but an opened card stays fully readable.
       opacity: unread || expanded ? 1 : 0.6,
       child: Card(
         margin: EdgeInsets.zero,

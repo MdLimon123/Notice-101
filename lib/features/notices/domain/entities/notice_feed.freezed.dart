@@ -1,22 +1,14 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
-// coverage:ignore-file
-// ignore_for_file: type=lint
-// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notice_feed.dart';
 
-// **************************************************************************
-// FreezedGenerator
-// **************************************************************************
 
-// dart format off
+
 T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$NoticeFeed {
 
  DateTime get serverTime; List<Notice> get notices;
-/// Create a copy of NoticeFeed
-/// with the given fields replaced by the non-null parameter values.
+
 @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 $NoticeFeedCopyWith<NoticeFeed> get copyWith => _$NoticeFeedCopyWithImpl<NoticeFeed>(this as NoticeFeed, _$identity);
@@ -60,8 +52,7 @@ class _$NoticeFeedCopyWithImpl<$Res>
   final NoticeFeed _self;
   final $Res Function(NoticeFeed) _then;
 
-/// Create a copy of NoticeFeed
-/// with the given fields replaced by the non-null parameter values.
+
 @pragma('vm:prefer-inline') @override $Res call({Object? serverTime = null,Object? notices = null,}) {
   return _then(_self.copyWith(
 serverTime: null == serverTime ? _self.serverTime : serverTime // ignore: cast_nullable_to_non_nullable
@@ -75,17 +66,7 @@ as List<Notice>,
 
 /// Adds pattern-matching-related methods to [NoticeFeed].
 extension NoticeFeedPatterns on NoticeFeed {
-/// A variant of `map` that fallback to returning `orElse`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _NoticeFeed value)?  $default,{required TResult orElse(),}){
 final _that = this;
@@ -96,18 +77,7 @@ return $default(_that);case _:
 
 }
 }
-/// A `switch`-like method, using callbacks.
-///
-/// Callbacks receives the raw object, upcasted.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case final Subclass2 value:
-///     return ...;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _NoticeFeed value)  $default,){
 final _that = this;
@@ -118,17 +88,7 @@ return $default(_that);case _:
 
 }
 }
-/// A variant of `map` that fallback to returning `null`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _NoticeFeed value)?  $default,){
 final _that = this;
@@ -139,17 +99,7 @@ return $default(_that);case _:
 
 }
 }
-/// A variant of `when` that fallback to an `orElse` callback.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( DateTime serverTime,  List<Notice> notices)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
@@ -159,18 +109,7 @@ return $default(_that.serverTime,_that.notices);case _:
 
 }
 }
-/// A `switch`-like method, using callbacks.
-///
-/// As opposed to `map`, this offers destructuring.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case Subclass2(:final field2):
-///     return ...;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( DateTime serverTime,  List<Notice> notices)  $default,) {final _that = this;
 switch (_that) {
@@ -180,17 +119,7 @@ return $default(_that.serverTime,_that.notices);case _:
 
 }
 }
-/// A variant of `when` that fallback to returning `null`
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( DateTime serverTime,  List<Notice> notices)?  $default,) {final _that = this;
 switch (_that) {
@@ -219,8 +148,7 @@ class _NoticeFeed implements NoticeFeed {
 }
 
 
-/// Create a copy of NoticeFeed
-/// with the given fields replaced by the non-null parameter values.
+
 @override @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 _$NoticeFeedCopyWith<_NoticeFeed> get copyWith => __$NoticeFeedCopyWithImpl<_NoticeFeed>(this, _$identity);
@@ -264,8 +192,7 @@ class __$NoticeFeedCopyWithImpl<$Res>
   final _NoticeFeed _self;
   final $Res Function(_NoticeFeed) _then;
 
-/// Create a copy of NoticeFeed
-/// with the given fields replaced by the non-null parameter values.
+
 @override @pragma('vm:prefer-inline') $Res call({Object? serverTime = null,Object? notices = null,}) {
   return _then(_NoticeFeed(
 serverTime: null == serverTime ? _self.serverTime : serverTime // ignore: cast_nullable_to_non_nullable
@@ -277,4 +204,4 @@ as List<Notice>,
 
 }
 
-// dart format on
+

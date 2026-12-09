@@ -8,7 +8,7 @@ enum NoticeFilter { all, unread, exams, classes, general }
 
 enum NoticeActionKind { markOne, markAll, refresh }
 
-/// A failed action the screen can tell the user about and retry.
+
 /// [seq] makes two identical failures in a row still count as new.
 @freezed
 abstract class NoticeActionFailure with _$NoticeActionFailure {
@@ -29,11 +29,10 @@ abstract class NoticeListState with _$NoticeListState {
     @Default(NoticeFilter.all) NoticeFilter filter,
     String? expandedId,
 
-    /// Ids whose save is in flight. Guards against double taps.
+
     @Default(<String>{}) Set<String> pendingIds,
 
-    /// Notices opened while the Unread filter is on stay visible until the
-    /// filter changes or the list refreshes, so a card never vanishes mid-read.
+
     @Default(<String>{}) Set<String> justRead,
     @Default(false) bool markingAll,
     NoticeActionFailure? failure,

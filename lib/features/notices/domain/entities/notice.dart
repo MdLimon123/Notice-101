@@ -20,7 +20,6 @@ abstract class Notice with _$Notice {
     String? link,
   }) = _Notice;
 
-  /// Picks the text for the given language code ('bn' or anything else = en).
   String title(String languageCode) => languageCode == 'bn' ? titleBn : titleEn;
 
   String body(String languageCode) => languageCode == 'bn' ? bodyBn : bodyEn;

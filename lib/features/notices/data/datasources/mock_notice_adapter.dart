@@ -26,7 +26,7 @@ class MockNoticeAdapter implements HttpClientAdapter {
   String? _serverTime;
   List<Map<String, dynamic>>? _notices;
 
-  /// In-memory read flags: id -> is_read.
+
   final Map<String, bool> _read = {};
 
   Future<void> _ensureLoaded() async {

@@ -25,13 +25,11 @@ class NoticeListController extends _$NoticeListController {
     );
   }
 
-  /// Full reload after a failed first load: shows the skeletons again.
   Future<void> retryLoad() async {
     state = const AsyncLoading();
     state = await AsyncValue.guard(_load);
   }
 
-  /// Pull to refresh. Keeps the current list if the refresh fails.
   Future<void> refresh() async {
     final current = state.value;
     if (current == null) return retryLoad();
@@ -59,7 +57,6 @@ class NoticeListController extends _$NoticeListController {
   void setFilter(NoticeFilter filter) =>
       _update((s) => s.copyWith(filter: filter, justRead: {}));
 
-  /// Tap on a card: expand or collapse it, and mark it read when opened.
   void toggleExpanded(String id) {
     final current = state.value;
     if (current == null) return;
@@ -68,8 +65,7 @@ class NoticeListController extends _$NoticeListController {
     if (opening) markRead(id);
   }
 
-  /// Optimistic: the notice turns read at once and the badge counts down.
-  /// If the save fails it goes back to unread and the screen offers Retry.
+
   Future<void> markRead(String id) async {
     final current = state.value;
     final notice = current?.byId(id);

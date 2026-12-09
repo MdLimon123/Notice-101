@@ -1,10 +1,7 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+
 
 part of 'notice_feed_dto.dart';
 
-// **************************************************************************
-// JsonSerializableGenerator
-// **************************************************************************
 
 _NoticeFeedDto _$NoticeFeedDtoFromJson(Map<String, dynamic> json) =>
     _NoticeFeedDto(

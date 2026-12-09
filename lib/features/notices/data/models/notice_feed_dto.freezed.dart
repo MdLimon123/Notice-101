@@ -1,28 +1,19 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
-// coverage:ignore-file
-// ignore_for_file: type=lint
-// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notice_feed_dto.dart';
 
-// **************************************************************************
-// FreezedGenerator
-// **************************************************************************
 
-// dart format off
 T _$identity<T>(T value) => value;
 
 /// @nodoc
 mixin _$NoticeFeedDto {
 
  String get serverTime; List<NoticeDto> get notices;
-/// Create a copy of NoticeFeedDto
-/// with the given fields replaced by the non-null parameter values.
+
 @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 $NoticeFeedDtoCopyWith<NoticeFeedDto> get copyWith => _$NoticeFeedDtoCopyWithImpl<NoticeFeedDto>(this as NoticeFeedDto, _$identity);
 
-  /// Serializes this NoticeFeedDto to a JSON map.
+
   Map<String, dynamic> toJson();
 
 
@@ -63,12 +54,11 @@ class _$NoticeFeedDtoCopyWithImpl<$Res>
   final NoticeFeedDto _self;
   final $Res Function(NoticeFeedDto) _then;
 
-/// Create a copy of NoticeFeedDto
-/// with the given fields replaced by the non-null parameter values.
+
 @pragma('vm:prefer-inline') @override $Res call({Object? serverTime = null,Object? notices = null,}) {
   return _then(_self.copyWith(
-serverTime: null == serverTime ? _self.serverTime : serverTime // ignore: cast_nullable_to_non_nullable
-as String,notices: null == notices ? _self.notices : notices // ignore: cast_nullable_to_non_nullable
+serverTime: null == serverTime ? _self.serverTime : serverTime 
+as String,notices: null == notices ? _self.notices : notices 
 as List<NoticeDto>,
   ));
 }

@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Saves read flags on the device so they survive an app restart.
+
 class NoticeLocalDataSource {
   NoticeLocalDataSource(this._prefs);
 
