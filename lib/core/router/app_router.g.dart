@@ -1,8 +1,13 @@
-
+// GENERATED CODE - DO NOT MODIFY BY HAND
 
 part of 'app_router.dart';
 
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
 @ProviderFor(appRouter)
 const appRouterProvider = AppRouterProvider._();

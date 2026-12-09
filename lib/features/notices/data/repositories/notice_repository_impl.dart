@@ -36,6 +36,16 @@ class NoticeRepositoryImpl implements NoticeRepository {
   }
 
   @override
+  Future<void> markUnread(String id) async {
+    try {
+      await remote.markUnread(id);
+      await local.setRead([id], isRead: false);
+    } catch (_) {
+      throw const NoticeFailure(NoticeFailureType.save);
+    }
+  }
+
+  @override
   Future<void> markAllRead() async {
     try {
       await remote.markAllRead();

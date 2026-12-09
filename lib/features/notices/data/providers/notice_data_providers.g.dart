@@ -1,7 +1,13 @@
-
+// GENERATED CODE - DO NOT MODIFY BY HAND
 
 part of 'notice_data_providers.dart';
 
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
 @ProviderFor(noticeDio)
 const noticeDioProvider = NoticeDioProvider._();
@@ -32,7 +38,7 @@ final class NoticeDioProvider extends $FunctionalProvider<Dio, Dio, Dio>
     return noticeDio(ref);
   }
 
-  
+  /// {@macro riverpod.override_with_value}
   Override overrideWithValue(Dio value) {
     return $ProviderOverride(
       origin: this,
@@ -78,7 +84,7 @@ final class NoticeRepositoryProvider
     return noticeRepository(ref);
   }
 
-
+  /// {@macro riverpod.override_with_value}
   Override overrideWithValue(NoticeRepository value) {
     return $ProviderOverride(
       origin: this,

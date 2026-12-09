@@ -3,7 +3,6 @@ import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 
-
 class MockNoticeAdapter implements HttpClientAdapter {
   MockNoticeAdapter({
     required this.loadAsset,
@@ -15,6 +14,7 @@ class MockNoticeAdapter implements HttpClientAdapter {
   });
 
   static final _readOne = RegExp(r'^/notices/([^/]+)/read$');
+  static final _unreadOne = RegExp(r'^/notices/([^/]+)/unread$');
 
   final Future<String> Function() loadAsset;
   final bool Function() takeLoadFailure;
@@ -25,7 +25,6 @@ class MockNoticeAdapter implements HttpClientAdapter {
 
   String? _serverTime;
   List<Map<String, dynamic>>? _notices;
-
 
   final Map<String, bool> _read = {};
 
@@ -80,6 +79,14 @@ class MockNoticeAdapter implements HttpClientAdapter {
         if (!_read.containsKey(id)) return _json({'error': 'not_found'}, 404);
         _read[id] = true;
         return _json({'id': id, 'is_read': true}, 200);
+      }
+
+      final unreadMatch = _unreadOne.firstMatch(path);
+      if (unreadMatch != null) {
+        final id = unreadMatch.group(1)!;
+        if (!_read.containsKey(id)) return _json({'error': 'not_found'}, 404);
+        _read[id] = false;
+        return _json({'id': id, 'is_read': false}, 200);
       }
     }
 

@@ -1,7 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/widgets.dart';
 
-
 String relativeTime(BuildContext context, DateTime time, DateTime now) {
   final diff = now.difference(time);
   if (diff.inMinutes < 1) return 'time.justNow'.tr();

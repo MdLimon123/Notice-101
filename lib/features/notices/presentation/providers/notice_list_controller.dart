@@ -65,34 +65,41 @@ class NoticeListController extends _$NoticeListController {
     if (opening) markRead(id);
   }
 
+  Future<void> markRead(String id) => setRead(id, isRead: true);
 
-  Future<void> markRead(String id) async {
+  /// Optimistic: the notice changes at once and the badge follows. If the
+  /// save fails it goes back and the screen offers Retry.
+  Future<void> setRead(String id, {required bool isRead}) async {
     final current = state.value;
     final notice = current?.byId(id);
     if (current == null || notice == null) return;
-    if (notice.isRead || current.pendingIds.contains(id)) return;
+    if (notice.isRead == isRead || current.pendingIds.contains(id)) return;
 
     _update(
       (s) => s.copyWith(
-        notices: _setRead(s.notices, {id}, true),
+        notices: _setRead(s.notices, {id}, isRead),
         pendingIds: {...s.pendingIds, id},
-        justRead: {...s.justRead, id},
+        justRead: isRead ? {...s.justRead, id} : ({...s.justRead}..remove(id)),
       ),
     );
     try {
-      await _repo.markRead(id);
+      if (isRead) {
+        await _repo.markRead(id);
+      } else {
+        await _repo.markUnread(id);
+      }
       if (!ref.mounted) return;
       _update((s) => s.copyWith(pendingIds: {...s.pendingIds}..remove(id)));
     } on NoticeFailure {
       if (!ref.mounted) return;
       _update(
         (s) => s.copyWith(
-          notices: _setRead(s.notices, {id}, false),
+          notices: _setRead(s.notices, {id}, !isRead),
           pendingIds: {...s.pendingIds}..remove(id),
-          justRead: {...s.justRead}..remove(id),
+          justRead: isRead ? ({...s.justRead}..remove(id)) : s.justRead,
         ),
       );
-      _fail(NoticeActionKind.markOne, id: id);
+      _fail(NoticeActionKind.markOne, id: id, toRead: isRead);
     }
   }
 
@@ -129,16 +136,21 @@ class NoticeListController extends _$NoticeListController {
   /// Called by the snackbar's Retry action.
   Future<void> retry(NoticeActionFailure failure) {
     return switch (failure.kind) {
-      NoticeActionKind.markOne => markRead(failure.id!),
+      NoticeActionKind.markOne => setRead(failure.id!, isRead: failure.toRead),
       NoticeActionKind.markAll => markAllRead(),
       NoticeActionKind.refresh => refresh(),
     };
   }
 
-  void _fail(NoticeActionKind kind, {String? id}) {
+  void _fail(NoticeActionKind kind, {String? id, bool toRead = true}) {
     _update(
       (s) => s.copyWith(
-        failure: NoticeActionFailure(kind: kind, id: id, seq: ++_failureSeq),
+        failure: NoticeActionFailure(
+          kind: kind,
+          id: id,
+          toRead: toRead,
+          seq: ++_failureSeq,
+        ),
       ),
     );
   }

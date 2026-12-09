@@ -1,5 +1,7 @@
 {
-  "app": { "title": "নোটিশ" },
+  "app": {
+    "title": "নোটিশ"
+  },
   "actions": {
     "markAllRead": "সব পড়া হয়েছে",
     "retry": "আবার চেষ্টা করুন",
@@ -41,10 +43,16 @@
   },
   "snackbar": {
     "markFailed": "পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
-    "markAllFailed": "সব পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি"
+    "markAllFailed": "সব পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
+    "markUnreadFailed": "অপঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "refreshFailed": "নোটিশ রিফ্রেশ করা যায়নি"
   },
   "debug": {
     "failNextLoad": "পরের লোড ব্যর্থ করুন",
     "failNextSave": "পরের সেভ ব্যর্থ করুন"
+  },
+  "language": {
+    "english": "English",
+    "bangla": "বাংলা"
   }
 }

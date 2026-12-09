@@ -10,6 +10,7 @@ import '../widgets/debug_menu_button.dart';
 import '../widgets/notice_card.dart';
 import '../widgets/notice_filter_bar.dart';
 import '../widgets/notice_skeleton_list.dart';
+import '../widgets/swipe_to_toggle_read.dart';
 
 class NoticesScreen extends ConsumerWidget {
   const NoticesScreen({super.key});
@@ -27,11 +28,14 @@ class NoticesScreen extends ConsumerWidget {
         ..hideCurrentSnackBar()
         ..showSnackBar(
           SnackBar(
-            content: Text(
-              failure.kind == NoticeActionKind.markAll
-                  ? 'snackbar.markAllFailed'.tr()
-                  : 'snackbar.markFailed'.tr(),
-            ),
+            content: Text(switch (failure.kind) {
+              NoticeActionKind.markAll => 'snackbar.markAllFailed'.tr(),
+              NoticeActionKind.refresh => 'snackbar.refreshFailed'.tr(),
+              NoticeActionKind.markOne =>
+                failure.toRead
+                    ? 'snackbar.markFailed'.tr()
+                    : 'snackbar.markUnreadFailed'.tr(),
+            }),
             action: SnackBarAction(
               label: 'actions.retry'.tr(),
               onPressed: () => controller.retry(failure),
@@ -162,12 +166,35 @@ class _NoticeList extends ConsumerWidget {
               separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.md),
               itemBuilder: (_, i) {
                 final notice = items[i];
-                return NoticeCard(
+                return SwipeToToggleRead(
                   key: ValueKey(notice.id),
-                  notice: notice,
-                  serverTime: state.serverTime,
-                  expanded: state.expandedId == notice.id,
-                  onTap: () => controller.toggleExpanded(notice.id),
+                  isRead: notice.isRead,
+                  onSwiped: () {
+                    final toRead = !notice.isRead;
+                    controller.setRead(notice.id, isRead: toRead);
+                    ScaffoldMessenger.of(context)
+                      ..hideCurrentSnackBar()
+                      ..showSnackBar(
+                        SnackBar(
+                          content: Text(
+                            toRead
+                                ? 'notice.markedRead'.tr()
+                                : 'notice.markedUnread'.tr(),
+                          ),
+                          action: SnackBarAction(
+                            label: 'actions.undo'.tr(),
+                            onPressed: () =>
+                                controller.setRead(notice.id, isRead: !toRead),
+                          ),
+                        ),
+                      );
+                  },
+                  child: NoticeCard(
+                    notice: notice,
+                    serverTime: state.serverTime,
+                    expanded: state.expandedId == notice.id,
+                    onTap: () => controller.toggleExpanded(notice.id),
+                  ),
                 );
               },
             ),

@@ -1,8 +1,13 @@
-
+// GENERATED CODE - DO NOT MODIFY BY HAND
 
 part of 'notice_list_controller.dart';
 
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
 @ProviderFor(NoticeListController)
 const noticeListControllerProvider = NoticeListControllerProvider._();
@@ -29,7 +34,7 @@ final class NoticeListControllerProvider
 }
 
 String _$noticeListControllerHash() =>
-    r'67e693d367db659f9ce3a6bdb537efbbfe91f6cd';
+    r'7284645b355cc75e1f7ed5dfc5a0a353c26bbdd6';
 
 abstract class _$NoticeListController extends $AsyncNotifier<NoticeListState> {
   FutureOr<NoticeListState> build();

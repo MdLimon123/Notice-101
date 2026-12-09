@@ -1,6 +1,13 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'notice.dart';
 
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
 
 // dart format off
 T _$identity<T>(T value) => value;
@@ -8,7 +15,8 @@ T _$identity<T>(T value) => value;
 mixin _$Notice {
 
  String get id; NoticeCategory get category; String get titleEn; String get titleBn; String get bodyEn; String get bodyBn; DateTime get publishedAt; bool get isRead; String? get link;
-
+/// Create a copy of Notice
+/// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 $NoticeCopyWith<Notice> get copyWith => _$NoticeCopyWithImpl<Notice>(this as Notice, _$identity);
@@ -52,7 +60,8 @@ class _$NoticeCopyWithImpl<$Res>
   final Notice _self;
   final $Res Function(Notice) _then;
 
-
+/// Create a copy of Notice
+/// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? category = null,Object? titleEn = null,Object? titleBn = null,Object? bodyEn = null,Object? bodyBn = null,Object? publishedAt = null,Object? isRead = null,Object? link = freezed,}) {
   return _then(_self.copyWith(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -73,8 +82,17 @@ as String?,
 
 /// Adds pattern-matching-related methods to [Notice].
 extension NoticePatterns on Notice {
-
-
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
 
 @optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Notice value)?  $default,{required TResult orElse(),}){
 final _that = this;
@@ -85,7 +103,18 @@ return $default(_that);case _:
 
 }
 }
-
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
 
 @optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Notice value)  $default,){
 final _that = this;
@@ -96,7 +125,17 @@ return $default(_that);case _:
 
 }
 }
-
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
 
 @optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Notice value)?  $default,){
 final _that = this;
@@ -107,7 +146,17 @@ return $default(_that);case _:
 
 }
 }
-
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
 
 @optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  NoticeCategory category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  DateTime publishedAt,  bool isRead,  String? link)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
@@ -117,7 +166,18 @@ return $default(_that.id,_that.category,_that.titleEn,_that.titleBn,_that.bodyEn
 
 }
 }
-
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
 
 @optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  NoticeCategory category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  DateTime publishedAt,  bool isRead,  String? link)  $default,) {final _that = this;
 switch (_that) {
@@ -127,7 +187,17 @@ return $default(_that.id,_that.category,_that.titleEn,_that.titleBn,_that.bodyEn
 
 }
 }
-
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
 
 @optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  NoticeCategory category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  DateTime publishedAt,  bool isRead,  String? link)?  $default,) {final _that = this;
 switch (_that) {
@@ -157,7 +227,8 @@ class _Notice extends Notice {
 @override final  bool isRead;
 @override final  String? link;
 
-
+/// Create a copy of Notice
+/// with the given fields replaced by the non-null parameter values.
 @override @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 _$NoticeCopyWith<_Notice> get copyWith => __$NoticeCopyWithImpl<_Notice>(this, _$identity);
@@ -201,7 +272,8 @@ class __$NoticeCopyWithImpl<$Res>
   final _Notice _self;
   final $Res Function(_Notice) _then;
 
-
+/// Create a copy of Notice
+/// with the given fields replaced by the non-null parameter values.
 @override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? category = null,Object? titleEn = null,Object? titleBn = null,Object? bodyEn = null,Object? bodyBn = null,Object? publishedAt = null,Object? isRead = null,Object? link = freezed,}) {
   return _then(_Notice(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
@@ -220,4 +292,4 @@ as String?,
 
 }
 
-
+// dart format on

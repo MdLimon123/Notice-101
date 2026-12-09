@@ -8,7 +8,6 @@ enum NoticeFilter { all, unread, exams, classes, general }
 
 enum NoticeActionKind { markOne, markAll, refresh }
 
-
 /// [seq] makes two identical failures in a row still count as new.
 @freezed
 abstract class NoticeActionFailure with _$NoticeActionFailure {
@@ -16,6 +15,9 @@ abstract class NoticeActionFailure with _$NoticeActionFailure {
     required NoticeActionKind kind,
     required int seq,
     String? id,
+
+    /// For [NoticeActionKind.markOne]: true = was marking read.
+    @Default(true) bool toRead,
   }) = _NoticeActionFailure;
 }
 
@@ -29,9 +31,7 @@ abstract class NoticeListState with _$NoticeListState {
     @Default(NoticeFilter.all) NoticeFilter filter,
     String? expandedId,
 
-
     @Default(<String>{}) Set<String> pendingIds,
-
 
     @Default(<String>{}) Set<String> justRead,
     @Default(false) bool markingAll,

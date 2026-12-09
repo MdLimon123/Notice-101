@@ -1,5 +1,7 @@
 {
-  "app": { "title": "Notices" },
+  "app": {
+    "title": "Notices"
+  },
   "actions": {
     "markAllRead": "Mark all read",
     "retry": "Retry",
@@ -41,10 +43,16 @@
   },
   "snackbar": {
     "markFailed": "Couldn't mark as read",
-    "markAllFailed": "Couldn't mark all as read"
+    "markAllFailed": "Couldn't mark all as read",
+    "markUnreadFailed": "Couldn't mark as unread",
+    "refreshFailed": "Couldn't refresh notices"
   },
   "debug": {
     "failNextLoad": "Fail next load",
     "failNextSave": "Fail next save"
+  },
+  "language": {
+    "english": "English",
+    "bangla": "বাংলা"
   }
 }

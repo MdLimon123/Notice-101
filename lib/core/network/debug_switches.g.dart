@@ -1,15 +1,19 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
 
 part of 'debug_switches.dart';
 
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
 
 @ProviderFor(DebugSwitches)
 const debugSwitchesProvider = DebugSwitchesProvider._();
 
-
 final class DebugSwitchesProvider
     extends $NotifierProvider<DebugSwitches, DebugSwitchesState> {
-
   const DebugSwitchesProvider._()
     : super(
         from: null,
@@ -28,7 +32,7 @@ final class DebugSwitchesProvider
   @override
   DebugSwitches create() => DebugSwitches();
 
-
+  /// {@macro riverpod.override_with_value}
   Override overrideWithValue(DebugSwitchesState value) {
     return $ProviderOverride(
       origin: this,
@@ -38,7 +42,6 @@ final class DebugSwitchesProvider
 }
 
 String _$debugSwitchesHash() => r'3339339b55c6c244eeb2e2c7db637cdf258d288b';
-
 
 abstract class _$DebugSwitches extends $Notifier<DebugSwitchesState> {
   DebugSwitchesState build();

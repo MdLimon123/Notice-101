@@ -5,7 +5,6 @@ import '../../../../core/theme/app_spacing.dart';
 import '../../../../core/utils/relative_time.dart';
 import '../../domain/entities/notice.dart';
 
-
 class NoticeCard extends StatelessWidget {
   const NoticeCard({
     super.key,

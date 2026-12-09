@@ -6,5 +6,7 @@ abstract interface class NoticeRepository {
 
   Future<void> markRead(String id);
 
+  Future<void> markUnread(String id);
+
   Future<void> markAllRead();
 }

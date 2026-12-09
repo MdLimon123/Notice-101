@@ -46,6 +46,12 @@ class FakeRepository implements NoticeRepository {
   }
 
   @override
+  Future<void> markUnread(String id) async {
+    await gate?.future;
+    if (failSaves) throw const NoticeFailure(NoticeFailureType.save);
+  }
+
+  @override
   Future<void> markAllRead() async {
     await gate?.future;
     if (failSaves) throw const NoticeFailure(NoticeFailureType.save);
@@ -144,5 +150,22 @@ void main() {
 
     controller.toggleExpanded('a');
     expect(current().expandedId, isNull);
+  });
+
+  test('swipe to unread rolls back when the save fails', () async {
+    await loaded();
+    final controller = container.read(noticeListControllerProvider.notifier);
+
+    await controller.setRead('c', isRead: false);
+    expect(current().byId('c')!.isRead, isFalse);
+
+    repo.failSaves = true;
+    await controller.setRead('c', isRead: true);
+    await controller.setRead('b', isRead: true);
+    expect(current().byId('b')!.isRead, isFalse);
+
+    await controller.setRead('c', isRead: true);
+    expect(current().byId('c')!.isRead, isFalse);
+    expect(current().failure?.toRead, isTrue);
   });
 }

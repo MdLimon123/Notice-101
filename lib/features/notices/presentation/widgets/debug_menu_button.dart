@@ -4,7 +4,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../../core/network/debug_switches.dart';
 
-
 class DebugMenuButton extends ConsumerWidget {
   const DebugMenuButton({super.key});
 
@@ -31,7 +30,9 @@ class DebugMenuButton extends ConsumerWidget {
         const PopupMenuDivider(),
         PopupMenuItem(
           value: () => context.setLocale(Locale(isBangla ? 'en' : 'bn')),
-          child: Text(isBangla ? 'English' : 'বাংলা'),
+          child: Text(
+            isBangla ? 'language.english'.tr() : 'language.bangla'.tr(),
+          ),
         ),
       ],
     );

@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../theme/app_spacing.dart';
 
-
 class StateMessageView extends StatelessWidget {
   const StateMessageView({
     super.key,
