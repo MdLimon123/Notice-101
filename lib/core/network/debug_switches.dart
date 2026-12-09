@@ -12,8 +12,7 @@ abstract class DebugSwitchesState with _$DebugSwitchesState {
   }) = _DebugSwitchesState;
 }
 
-/// Makes the next load or save fail once, so the error state and the
-/// rollback can be shown on demand.
+
 @Riverpod(keepAlive: true)
 class DebugSwitches extends _$DebugSwitches {
   @override
@@ -25,7 +24,7 @@ class DebugSwitches extends _$DebugSwitches {
   void setFailNextSave(bool value) =>
       state = state.copyWith(failNextSave: value);
 
-  /// Returns true once, then turns itself off.
+ 
   bool takeLoadFailure() {
     final fail = state.failNextLoad;
     if (fail) state = state.copyWith(failNextLoad: false);

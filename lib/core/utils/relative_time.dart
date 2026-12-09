@@ -1,8 +1,7 @@
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/widgets.dart';
 
-/// "Just now", "2 h ago", "Yesterday", "Mon" or "Dec 2", compared with the
-/// server time so the mock data always reads the same.
+
 String relativeTime(BuildContext context, DateTime time, DateTime now) {
   final diff = now.difference(time);
   if (diff.inMinutes < 1) return 'time.justNow'.tr();

@@ -1,19 +1,12 @@
-// GENERATED CODE - DO NOT MODIFY BY HAND
+
 
 part of 'shared_preferences_provider.dart';
 
-// **************************************************************************
-// RiverpodGenerator
-// **************************************************************************
 
-// GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint, type=warning
-/// Overridden in main() with the real instance.
 
 @ProviderFor(sharedPreferences)
 const sharedPreferencesProvider = SharedPreferencesProvider._();
 
-/// Overridden in main() with the real instance.
 
 final class SharedPreferencesProvider
     extends
@@ -23,7 +16,7 @@ final class SharedPreferencesProvider
           SharedPreferences
         >
     with $Provider<SharedPreferences> {
-  /// Overridden in main() with the real instance.
+ 
   const SharedPreferencesProvider._()
     : super(
         from: null,
@@ -49,7 +42,7 @@ final class SharedPreferencesProvider
     return sharedPreferences(ref);
   }
 
-  /// {@macro riverpod.override_with_value}
+
   Override overrideWithValue(SharedPreferences value) {
     return $ProviderOverride(
       origin: this,

@@ -3,8 +3,7 @@ import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
 
-/// A fake server behind Dio. It answers the four calls from the brief,
-/// keeps read flags in memory, and can fail once on demand.
+
 class MockNoticeAdapter implements HttpClientAdapter {
   MockNoticeAdapter({
     required this.loadAsset,

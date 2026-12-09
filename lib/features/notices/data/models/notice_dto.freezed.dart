@@ -85,17 +85,7 @@ as String?,
 
 /// Adds pattern-matching-related methods to [NoticeDto].
 extension NoticeDtoPatterns on NoticeDto {
-/// A variant of `map` that fallback to returning `orElse`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _NoticeDto value)?  $default,{required TResult orElse(),}){
 final _that = this;
@@ -106,19 +96,6 @@ return $default(_that);case _:
 
 }
 }
-/// A `switch`-like method, using callbacks.
-///
-/// Callbacks receives the raw object, upcasted.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case final Subclass2 value:
-///     return ...;
-/// }
-/// ```
-
 @optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _NoticeDto value)  $default,){
 final _that = this;
 switch (_that) {
@@ -128,17 +105,7 @@ return $default(_that);case _:
 
 }
 }
-/// A variant of `map` that fallback to returning `null`.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case final Subclass value:
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _NoticeDto value)?  $default,){
 final _that = this;
@@ -149,17 +116,7 @@ return $default(_that);case _:
 
 }
 }
-/// A variant of `when` that fallback to an `orElse` callback.
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return orElse();
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  String publishedAt,  bool isRead,  String? link)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
@@ -169,18 +126,7 @@ return $default(_that.id,_that.category,_that.titleEn,_that.titleBn,_that.bodyEn
 
 }
 }
-/// A `switch`-like method, using callbacks.
-///
-/// As opposed to `map`, this offers destructuring.
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case Subclass2(:final field2):
-///     return ...;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  String publishedAt,  bool isRead,  String? link)  $default,) {final _that = this;
 switch (_that) {
@@ -190,17 +136,7 @@ return $default(_that.id,_that.category,_that.titleEn,_that.titleBn,_that.bodyEn
 
 }
 }
-/// A variant of `when` that fallback to returning `null`
-///
-/// It is equivalent to doing:
-/// ```dart
-/// switch (sealedClass) {
-///   case Subclass(:final field):
-///     return ...;
-///   case _:
-///     return null;
-/// }
-/// ```
+
 
 @optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String category,  String titleEn,  String titleBn,  String bodyEn,  String bodyBn,  String publishedAt,  bool isRead,  String? link)?  $default,) {final _that = this;
 switch (_that) {
@@ -230,8 +166,7 @@ class _NoticeDto extends NoticeDto {
 @override final  bool isRead;
 @override final  String? link;
 
-/// Create a copy of NoticeDto
-/// with the given fields replaced by the non-null parameter values.
+
 @override @JsonKey(includeFromJson: false, includeToJson: false)
 @pragma('vm:prefer-inline')
 _$NoticeDtoCopyWith<_NoticeDto> get copyWith => __$NoticeDtoCopyWithImpl<_NoticeDto>(this, _$identity);
@@ -278,19 +213,18 @@ class __$NoticeDtoCopyWithImpl<$Res>
   final _NoticeDto _self;
   final $Res Function(_NoticeDto) _then;
 
-/// Create a copy of NoticeDto
-/// with the given fields replaced by the non-null parameter values.
+
 @override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? category = null,Object? titleEn = null,Object? titleBn = null,Object? bodyEn = null,Object? bodyBn = null,Object? publishedAt = null,Object? isRead = null,Object? link = freezed,}) {
   return _then(_NoticeDto(
-id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as String,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
-as String,titleEn: null == titleEn ? _self.titleEn : titleEn // ignore: cast_nullable_to_non_nullable
-as String,titleBn: null == titleBn ? _self.titleBn : titleBn // ignore: cast_nullable_to_non_nullable
-as String,bodyEn: null == bodyEn ? _self.bodyEn : bodyEn // ignore: cast_nullable_to_non_nullable
-as String,bodyBn: null == bodyBn ? _self.bodyBn : bodyBn // ignore: cast_nullable_to_non_nullable
-as String,publishedAt: null == publishedAt ? _self.publishedAt : publishedAt // ignore: cast_nullable_to_non_nullable
-as String,isRead: null == isRead ? _self.isRead : isRead // ignore: cast_nullable_to_non_nullable
-as bool,link: freezed == link ? _self.link : link // ignore: cast_nullable_to_non_nullable
+id: null == id ? _self.id : id 
+as String,category: null == category ? _self.category : category 
+as String,titleEn: null == titleEn ? _self.titleEn : titleEn 
+as String,titleBn: null == titleBn ? _self.titleBn : titleBn
+as String,bodyEn: null == bodyEn ? _self.bodyEn : bodyEn 
+as String,bodyBn: null == bodyBn ? _self.bodyBn : bodyBn 
+as String,publishedAt: null == publishedAt ? _self.publishedAt : publishedAt 
+as String,isRead: null == isRead ? _self.isRead : isRead 
+as bool,link: freezed == link ? _self.link : link 
 as String?,
   ));
 }
@@ -298,4 +232,4 @@ as String?,
 
 }
 
-// dart format on
+

@@ -2,8 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme/app_spacing.dart';
 
-/// Centered icon + title + message (+ optional action). Used for the empty,
-/// error and "all caught up" states.
+
 class StateMessageView extends StatelessWidget {
   const StateMessageView({
     super.key,

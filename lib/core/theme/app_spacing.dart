@@ -1,4 +1,3 @@
-/// Spacing scale used across the app. Never hard-code paddings in widgets.
 abstract final class AppSpacing {
   static const double xs = 4;
   static const double sm = 8;

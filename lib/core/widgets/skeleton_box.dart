@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// A grey placeholder block that gently pulses while content loads.
 class SkeletonBox extends StatelessWidget {
   const SkeletonBox({
     super.key,
